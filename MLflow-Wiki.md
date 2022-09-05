@@ -4,5 +4,5 @@ Welcome to the mlflow wiki!
 
 ```bash
 # Run pylint on updated files
-pylint $(git diff --name only)
+pylint $(git diff --name-only)
 ```
