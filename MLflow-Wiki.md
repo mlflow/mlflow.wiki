@@ -18,6 +18,9 @@ pytest /path/to/file.py
 
 # Run a specific test in a specific file
 pytest /path/to/file.py -k test_foo_bar
+
+# Disable output capturing
+pytest ... -s
 ```
 
 
