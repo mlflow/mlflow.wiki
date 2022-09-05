@@ -5,7 +5,7 @@ Welcome to the mlflow wiki!
 ### UI
 
 ```bash
-# Quickly launch MLflow UI in mlflow==1.x.y without checking out v1.x.y branch.
+# Quickly launch MLflow UI in mlflow==1.x.y without checking out v1.x.y branch
 docker run --rm -p 5000:5000 python:3.8 bash -c 'pip install mlflow==1.x.y && mlflow server --host 0.0.0.0'
 ```
 
