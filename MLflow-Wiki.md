@@ -14,9 +14,12 @@ pytest /path/to/file.py -k test_foo_bar
 ```
 
 
-### Linting
+### Linting & Formatting
 
 ```bash
-# Run pylint on updated files
+# Format updated files
+black $(git diff --name-only)
+
+# Lint updated files
 pylint $(git diff --name-only)
 ```
