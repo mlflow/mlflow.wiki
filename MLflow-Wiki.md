@@ -13,6 +13,13 @@ docker run --rm -p 5000:5000 python:3.8 bash -c 'pip install mlflow==1.x.y && ml
 ./dev/run-dev-server.sh
 ```
 
+### R
+
+```bash
+# Test R code interactively
+docker run --rm -it rocker/r-ver
+```
+
 ### Testing
 
 ```bash
@@ -26,7 +33,6 @@ pytest /path/to/file.py -k test_foo_bar
 # Disable output capturing
 pytest ... -s
 ```
-
 
 ### Linting & Formatting
 
