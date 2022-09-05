@@ -2,6 +2,13 @@ Welcome to the mlflow wiki!
 
 ## Useful commands
 
+### UI
+
+```bash
+# Quick launch MLflow UI in mlflow==1.x.y
+docker run --rm -p 5000:5000 python:3.8 bash -c 'pip install mlflow==1.x.y && mlflow server --host 0.0.0.0'
+```
+
 ### Testing
 
 ```bash
