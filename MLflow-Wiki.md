@@ -23,7 +23,7 @@ docker run --rm -p 5000:5000 python:3.8 bash -c 'pip install mlflow==1.x.y && ml
 ### R
 
 ```bash
-# Open interactive R shell
+# Run R in interactive mode. Useful when testing R code.
 docker run --rm -it rocker/r-ver
 ```
 
