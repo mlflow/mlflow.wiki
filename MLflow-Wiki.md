@@ -2,6 +2,13 @@ Welcome to the mlflow wiki!
 
 ## Useful commands
 
+### Git
+
+```bash
+# Skip git commit hooks
+git commit --no-verify -s -m "commit message"
+```
+
 ### UI
 
 ```bash
