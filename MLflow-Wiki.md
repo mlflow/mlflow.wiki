@@ -9,6 +9,16 @@ Welcome to the mlflow wiki!
 git commit --no-verify -s -m "commit message"
 ```
 
+### PIP
+
+```bash
+# Install merged version of PR 123
+pip install git+https://github.com/mlflow/mlflow.git@refs/pull/123/merge
+
+# Install unmerged version of PR 123
+pip install git+https://github.com/mlflow/mlflow.git@refs/pull/123/head
+```
+
 ### UI
 
 ```bash
