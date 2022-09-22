@@ -63,7 +63,7 @@ pylint $(git diff --name-only)
 
 ### Local debugging
 
-The `condaforge/miniforge3` image is useful when debugging errors:
+The `condaforge/miniforge3` image is useful when debugging errors without polluting the local environment:
 
 ```
 docker run -it --rm -w /mlflow -v $(pwd):/mlflow condaforge/miniforge3
