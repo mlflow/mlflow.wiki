@@ -59,3 +59,12 @@ black $(git diff --name-only)
 # Lint updated files.
 pylint $(git diff --name-only)
 ```
+
+
+### Local debugging
+
+The `condaforge/miniforge3` image is useful when debugging errors:
+
+```
+docker run -it --rm -w /mlflow -v $(pwd):/mlflow condaforge/miniforge3
+```
