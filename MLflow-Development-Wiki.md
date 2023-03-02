@@ -22,7 +22,7 @@ pip install git+https://github.com/mlflow/mlflow.git@refs/pull/123/head
 ### UI
 
 ```bash
-# Launch MLflow UI in mlflow==1.x.y without checking out v1.x.y branch.
+# Launch MLflow UI of the latest mlflow
 docker run --rm -w /mlflow -v $(pwd)/mlruns:/mlflow/mlruns -p 5000:5000 python:3.8 bash -c 'pip install mlflow && mlflow server --host 0.0.0.0 --gunicorn-opts "--log-level debug"'
 
 # Launch dev tracking server and UI (equivalent to running `mlflow server` and `yarn start`).
