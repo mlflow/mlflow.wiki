@@ -1,4 +1,4 @@
-```python
+````python
 from __future__ import annotations
 
 import subprocess
@@ -218,4 +218,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
-```
+````
