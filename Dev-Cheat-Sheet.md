@@ -37,9 +37,9 @@ docker run --rm -w /mlflow -v $(pwd)/mlruns:/mlflow/mlruns -p 5000:5000 python:3
 docker run --rm -it rocker/r-ver
 ```
 
-### Testing
+### pytest
 
-https://docs.pytest.org/en/6.2.x/usage.html#specifying-tests-selecting-tests is worth a read.
+https://docs.pytest.org/en/6.2.x/usage.html#specifying-tests-selecting-tests
 
 ### Debugging issues
 
