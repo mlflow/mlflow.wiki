@@ -1,21 +1,20 @@
-Welcome to the mlflow wiki!
+# Cheat Sheet
 
-## Useful commands
-
-### Git
+Skip git commit hooks:
 
 ```bash
-# Skip git commit hooks
-git commit --no-verify -s -m "commit message"
+git commit -n -s -m "commit message"
 ```
 
-### PIP
+Install merged version of PR 123:
 
 ```bash
-# Install merged version of PR 123
 pip install git+https://github.com/mlflow/mlflow.git@refs/pull/123/merge
+```
 
-# Install unmerged version of PR 123
+Install unmerged version of PR 123:
+
+```
 pip install git+https://github.com/mlflow/mlflow.git@refs/pull/123/head
 ```
 
