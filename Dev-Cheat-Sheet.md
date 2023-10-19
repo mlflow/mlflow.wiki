@@ -39,7 +39,7 @@ docker run --rm -it rocker/r-ver
 
 ### Testing
 
-https://docs.pytest.org/en/6.2.x/usage.html#specifying-tests-selecting-tests
+https://docs.pytest.org/en/6.2.x/usage.html#specifying-tests-selecting-tests is worth a read.
 
 ### Debugging issues
 
