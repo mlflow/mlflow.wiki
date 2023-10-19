@@ -49,7 +49,7 @@ The `condaforge/miniforge3` image is useful when debugging errors without pollut
 docker run -it --rm -w /mlflow -v $(pwd):/mlflow condaforge/miniforge3
 ```
 
-Run a.py with the latest version of MLflow:
+Run `a.py` with the latest version of mlflow:
 
 ```
 docker run --rm -w /mlflow -v $(pwd)/a.py:/mlflow/a.py python:3.8 bash -c "pip install mlflow && python a.py"
