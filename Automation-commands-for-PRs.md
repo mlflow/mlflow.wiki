@@ -1,6 +1,7 @@
-| Command                        | Example                | Description                                        |
-| :----------------------------- | :--------------------- | :------------------------------------------------- |
-| `@mlflow-autmation autoformat` | -                      | Autoformat the PR code.                            |
-| `/crt <flavors>`               | `/crt sklearn,xgboost` | Run cross-version tests for the specified flavors. |
+| Command                         | Example                               | Description                                        |
+| :------------------------------ | :------------------------------------ | :------------------------------------------------- |
+| `@mlflow-autmation autoformat`  | -                                     | Autoformat the PR code.                            |
+| `/cross-version-test <flavors>` | `/cross-version-test sklearn,xgboost` | Run cross-version tests for the specified flavors. |
+| `/crt <flavors>`                | `/crt sklearn,xgboost`                | Alias for `/cross-version-test`.                   |
 
 - Only maintainers can use these commands for security purposes.
