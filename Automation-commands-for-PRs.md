@@ -1,6 +1,6 @@
 | Command                         | Example                               | Description                                        |
 | :------------------------------ | :------------------------------------ | :------------------------------------------------- |
-| `@mlflow-autmation autoformat`  | -                                     | Autoformat the PR code.                            |
+| `@mlflow-automation autoformat`  | -                                     | Autoformat the PR code.                            |
 | `/cross-version-test <flavors>` | `/cross-version-test sklearn,xgboost` | Run cross-version tests for the specified flavors. |
 | `/cvt <flavors>`                | `/cvt sklearn,xgboost`                | Alias for `/cross-version-test`.                   |
 
