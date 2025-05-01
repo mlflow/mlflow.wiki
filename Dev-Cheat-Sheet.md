@@ -41,6 +41,11 @@ docker run --rm -it rocker/r-ver
 
 https://docs.pytest.org/en/6.2.x/usage.html#specifying-tests-selecting-tests
 
+```
+# Show what fixtures and tests would be executed but don't execute anything
+pytest --setup-plan <test>
+```
+
 ### Debugging issues
 
 The `condaforge/miniforge3` image is useful when debugging errors without polluting the local environment:
