@@ -43,7 +43,7 @@ sequenceDiagram
 | ------------------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
 | **S3 bucket** `mlflow-docs-preview`   | `private` ACL, static‑site hosting _off_                                       | Only CloudFront can read via Origin Access Control (OAC)                                                        |
 | **CloudFront distribution**           | Origin: above bucket; Alt‑Domain: `*.docs.mlflow.org`                          | Optional Lambda\@Edge to rewrite `/` → `/index.html` per prefix                                                 |
-| **ACM certificate**                   | `*.docs.mlflow.org`                                                            | Must be issued in **us‑east‑1** for CloudFront                                                                  |
+| **ACM certificate**                   | `*.docs.mlflow.org`                                                            |                                                                  |
 | **IAM role** `mlflow-docs-preview-ci` | `sts:AssumeRoleWithWebIdentity` trust on `token.actions.githubusercontent.com` | Policy grants `s3:PutObject`, `s3:DeleteObject`, `cloudfront:CreateInvalidation` limited to the bucket & distro |
 | **Route 53 record**                   | `*.docs.mlflow.org` **CNAME** → CloudFront domain                              | No per‑PR DNS changes needed                                                                                    |
 
