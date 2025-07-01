@@ -100,7 +100,7 @@ MLflow defines its package configurations in `pyproject.toml`.
 
 Use `uv` to install the dependencies quickly.
 
-```bash
+``bash
 # Create a virtual environment (if not already created)
 uv venv --python 3.10
 source .venv/bin/activate
@@ -110,15 +110,15 @@ uv pip install -e .
 uv pip install -r requirements/test-requirements.txt
 # Install lint dependencies
 uv pip install -r requirements/lint-requirements.txt
-```
+``
 
 This setup install the minimum dependencies to run MLflow and tests for core functionality. You may also want to install extra dependencies such as machine learning frameworks, if you face missing dependencies errors.
 
 ### Code Quality and Formatting
 
-```bash
+``bash
 pre-commit run --all-files
-```
+``
 
 ### Testing
 
@@ -140,7 +140,7 @@ TODO: Integrate with Playwright for automated testing.
 - Prefer function-based tests over class-based tests in pytest.
 ```
 
-# `mlflow/genai/evaluation/CLAUDE.md`
+## `mlflow/genai/evaluation/CLAUDE.md`
 
 ```
 # CLAUDE.md - MLflow GenAI Evaluation
@@ -151,7 +151,7 @@ MLflow GenAI Evaluation provides comprehensive evaluation capabilities for gener
 
 ### Quick Example
 
-```python
+``python
 import mlflow
 from mlflow.genai.scorers import Correctness, Safety, Guidelines
 
@@ -165,7 +165,7 @@ results = mlflow.genai.evaluate(
         Guidelines(guidelines=["Do not use any profanity."])
     ]
 )
-```
+``
 
 ## Architecture
 
@@ -216,22 +216,22 @@ open-source MLflow code base in the near future.
 
 ### Dependencies
 
-```bash
+``bash
 # databricks-agents package is required for GenAI evaluation before migration
 uv pip install mlflow[databricks]
-```
+``
 
 
 ## Testing
 
-```bash
+``bash
 # Run all GenAI tests
 pytest tests/genai
 
 # Run specific test files
 pytest tests/genai/evaluate/test_evaluation.py
 pytest tests/genai/scorers
-```
+``
 
 ### Test Structure
 
@@ -272,7 +272,7 @@ MLflow Tracing provides observability for GenAI applications and traditional ML 
 
 ### Quick Example
 
-```python
+``python
 
 # Decorate a function to create a span
 @mlflow.trace
@@ -285,7 +285,7 @@ with mlflow.start_span("my_span"):
 
 # Auto-tracing for LLM providers and GenAI frameworks.
 mlflow.openai.autolog()
-```
+``
 
 ## Architecture
 
@@ -355,7 +355,7 @@ Tracing doesn't require additional setup beyond the normal MLflow development se
 
 ### Running Tracing Tests
 
-```bash
+``bash
 # Run main tracing tests
 pytest tests/tracing/
 
@@ -370,10 +370,10 @@ pytest tests/stores/tracking/test_sqlalchemy_store.py -k trace
 
 # Test with debug logging enabled
 pytest tests/tracing/ --log-level debug
-```
+``
 
 ### Debug Tips
-```python
+``python
 # Enable debug logging
 import logging
 logging.getLogger("mlflow.tracing").setLevel(logging.DEBUG)
@@ -381,7 +381,7 @@ logging.getLogger("mlflow.tracing").setLevel(logging.DEBUG)
 # Check if the trace exporter is properly configured
 from mlflow.tracing.provider import _get_trace_exporter
 print(_get_trace_exporter())
-```
+``
 
 Adding `print()` statements in the data flow is a naive but effective way to debug tracing issues.
 
