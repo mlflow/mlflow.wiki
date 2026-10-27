@@ -52,5 +52,13 @@ gh workflow run triage.yml -R mlflow/mlflow -f issue_number=12345 [-f dry_run=fa
 
 ## Admin
 
-- `TRIAGE_DISABLED=true` (Actions variable) pauses the bot; `TRIAGE_PR_DISABLED=true` stops PRs only.
-- Bot logic lives in [`.claude/skills/triage`](https://github.com/mlflow/mlflow/tree/master/.claude/skills/triage). Test changes from an `mlflow/mlflow` branch with `gh workflow run triage.yml --ref <branch>`.
+Repository Actions variables (Settings > Secrets and variables > Actions > Variables):
+
+| Variable | Effect |
+| :--- | :--- |
+| `TRIAGE_DISABLED=true` | Pauses all new triage runs |
+| `TRIAGE_PR_DISABLED=true` | Keeps triage running but stops opening PRs |
+| `TRIAGE_MLFLOW_TRACE_LOCATION` | `<catalog>.<schema>.<table_prefix>` of a UC-linked experiment; enables agent tracing to MLflow |
+| `TRIAGE_SQL_WAREHOUSE_ID` | Warehouse used to find and tag the run's trace |
+
+Bot logic lives in [`.claude/skills/triage`](https://github.com/mlflow/mlflow/tree/master/.claude/skills/triage). Test changes from an `mlflow/mlflow` branch with `gh workflow run triage.yml --ref <branch>`.
