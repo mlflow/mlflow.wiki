@@ -1,9 +1,9 @@
 <!--
-updated: 2026-10-27T01:42:00Z
-commit: 38e911ea97ddc05ed8a4ae7e22085adc59f4d91a
+updated: 2026-10-27T08:55:18Z
+commit: df084e9c2841a2c49129e1dc8bbeffd6fa9fed73
 -->
 
-_Last updated: 2026-10-27 01:42 UTC (based on [`38e911ea97`](https://github.com/mlflow/mlflow/tree/38e911ea97ddc05ed8a4ae7e22085adc59f4d91a))_
+_Last updated: 2026-10-27 08:55 UTC (based on [`df084e9c28`](https://github.com/mlflow/mlflow/tree/df084e9c2841a2c49129e1dc8bbeffd6fa9fed73))_
 
 The triage bot ([`triage.yml`](https://github.com/mlflow/mlflow/blob/master/.github/workflows/triage.yml)) runs a Claude Code agent on new issues: it reproduces bugs, assesses feature requests, posts a report, and may open a fix PR. Always verify its findings.
 
@@ -17,7 +17,8 @@ flowchart LR
 
 - The agent runs in a sandbox with no access to repo secrets. PRs may only touch `mlflow/`, `tests/`, and `docs/`.
 - Issues reporting a security vulnerability are closed with a pointer to private reporting.
-- No report on an issue means it was filtered out or failed. The workflow run summary says why.
+- Issues opened by repo admins, maintainers, and collaborators with write access are skipped by default, since they usually plan to handle them. Bots are always triaged.
+- No report on an issue means it was skipped, filtered out, or failed. The workflow run summary says why.
 
 ## Using it
 
@@ -31,7 +32,7 @@ Find reports by label, e.g. [`triage: reproduced`](https://github.com/mlflow/mlf
 | `feasible`, `needs-design` | Decide on the feature/design, then `/triage implement ...` |
 | `skipped` | Triage manually (sandbox couldn't run it) |
 
-Maintainers can direct the bot by commenting on an open issue:
+Maintainers and collaborators with write access can direct the bot by commenting on an open issue:
 
 ```
 /triage open a PR with the first option
@@ -39,11 +40,11 @@ Maintainers can direct the bot by commenting on an open issue:
 /triage
 ```
 
-A bare `/triage` re-runs triage with the latest discussion. To skip triage, open the issue with this in the body:
+A bare `/triage` re-runs triage with the latest discussion, including on issues skipped by default. To triage your own issue when it opens, include this in the body:
 
 ```
 <!-- triage
-skip: true
+skip: false
 -->
 ```
 
