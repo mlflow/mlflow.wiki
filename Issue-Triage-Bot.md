@@ -1,4 +1,4 @@
-_Last updated: 2026-10-27 01:42 UTC_
+_Last updated: 2026-10-27 01:42 UTC (based on [`38e911ea97`](https://github.com/mlflow/mlflow/tree/38e911ea97ddc05ed8a4ae7e22085adc59f4d91a))_
 
 The triage bot ([`triage.yml`](https://github.com/mlflow/mlflow/blob/master/.github/workflows/triage.yml)) runs a Claude Code agent on new issues: it reproduces bugs, assesses feature requests, posts a report, and may open a fix PR. Always verify its findings.
 
