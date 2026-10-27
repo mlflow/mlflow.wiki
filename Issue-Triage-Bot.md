@@ -1,7 +1,7 @@
----
+<!--
 updated: 2026-10-27T01:42:00Z
 commit: 38e911ea97ddc05ed8a4ae7e22085adc59f4d91a
----
+-->
 
 _Last updated: 2026-10-27 01:42 UTC (based on [`38e911ea97`](https://github.com/mlflow/mlflow/tree/38e911ea97ddc05ed8a4ae7e22085adc59f4d91a))_
 
