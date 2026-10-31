@@ -1,9 +1,9 @@
 <!--
-updated: 2026-10-27T08:55:18Z
+updated: 2026-10-31T09:50:00Z
 commit: df084e9c2841a2c49129e1dc8bbeffd6fa9fed73
 -->
 
-_Last updated: 2026-10-27 08:55 UTC (based on [`df084e9c28`](https://github.com/mlflow/mlflow/tree/df084e9c2841a2c49129e1dc8bbeffd6fa9fed73))_
+_Last updated: 2026-10-31 09:50 UTC by [kriscon-db](https://github.com/kriscon-db) (based on [`df084e9c28`](https://github.com/mlflow/mlflow/tree/df084e9c2841a2c49129e1dc8bbeffd6fa9fed73))_
 
 The triage bot ([`triage.yml`](https://github.com/mlflow/mlflow/blob/master/.github/workflows/triage.yml)) runs a Claude Code agent on new issues: it reproduces bugs, assesses feature requests, posts a report, and may open a fix PR. Always verify its findings.
 
@@ -26,11 +26,20 @@ Find reports by label, e.g. [`triage: reproduced`](https://github.com/mlflow/mlf
 
 | Verdict | Next step |
 | :--- | :--- |
-| `reproduced` | Review the bot PR, or pick a fix with `/triage open a PR with ...` |
+| `reproduced` | Decide who writes the fix (see [Who writes the fix](#who-writes-the-fix)) |
 | `already-fixed`, `already-supported` | Point the author to the fix or existing API and close |
 | `not-reproduced`, `needs-info` | Ask the author for what's missing, then `/triage` again |
 | `feasible`, `needs-design` | Decide on the feature/design, then `/triage implement ...` |
 | `skipped` | Triage manually (sandbox couldn't run it) |
+
+### Who writes the fix
+
+For a reproduced bug, the maintainer handling the issue decides how the fix gets written. Any of these is fine:
+
+- Review the bot's PR, if it opened one. It only opens one when the fix leaves no design choice open.
+- Ask the bot for a PR: `/triage open a PR with the first option`.
+- Write the fix yourself, for example when it changes core behavior or involves trade-offs the bot can't verify. Close the bot's PR if there is one, and link your PR from the issue.
+- Add the `ready` label so a contributor can open the PR.
 
 Maintainers and collaborators with write access can direct the bot by commenting on an open issue:
 
