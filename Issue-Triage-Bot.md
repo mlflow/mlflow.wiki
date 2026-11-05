@@ -73,6 +73,8 @@ Repository Actions variables (Settings > Secrets and variables > Actions > Varia
 | :--- | :--- |
 | `TRIAGE_DISABLED=true` | Pauses all new triage runs |
 | `TRIAGE_PR_DISABLED=true` | Keeps triage running but stops opening PRs |
+| `TRIAGE_MODEL` | AI Gateway Claude model for automatic runs (default `databricks-claude-opus-5-5`; see [supported models](https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models)) |
+| `TRIAGE_EFFORT` | Reasoning effort for automatic runs: `low`, `medium`, `high`, `xhigh`, or `max` (default `high`) |
 | `TRIAGE_MLFLOW_TRACE_LOCATION` | `<catalog>.<schema>.<table_prefix>` of a UC-linked experiment; enables agent tracing to MLflow |
 | `TRIAGE_SQL_WAREHOUSE_ID` | Warehouse used to find and tag the run's trace |
 
